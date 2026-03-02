@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "opnet-bob": {
+      "url": "https://ai.opnet.org/mcp"
+    }
+  }
+}
