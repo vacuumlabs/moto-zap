@@ -1,0 +1,42 @@
+{
+  "name": "sc",
+  "version": "0.0.1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "zap-in:build": "asc src/zap-in/index.ts --target zap-in --measure --uncheckedBehavior never",
+    "build": "npm run zap-in:build",
+    "clean": "rm -f build/*.wasm && rm -f build/*.wat && rm -f build/*.js && rm -f build/*.d.ts && rm -rf node_modules",
+    "format": "prettier --write \"src/**/*.ts\" \"scripts/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"scripts/**/*.ts\"",
+    "lint": "eslint scripts",
+    "lint:fix": "eslint scripts --fix",
+    "typecheck": "tsc --noEmit",
+    "deploy": "tsx scripts/deploy.ts"
+  },
+  "engines": {
+    "node": "^25.7.0"
+  },
+  "dependencies": {
+    "@assemblyscript/loader": "^0.28.9",
+    "@btc-vision/as-bignum": "0.1.2",
+    "@btc-vision/assemblyscript": "^0.29.2",
+    "@btc-vision/btc-runtime": "^1.11.0-rc.10",
+    "@btc-vision/opnet-transform": "^1.2.0",
+    "opnet": "^1.8.1-rc.19"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.4.0",
+    "typescript": "^5.9.3",
+    "tsx": "^4.21.0"
+  },
+  "resolutions": {
+    "@btc-vision/btc-runtime": "^1.11.0-beta.1"
+  }
+}

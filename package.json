@@ -1,0 +1,13 @@
+{
+  "name": "MotoZap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zap-In functionality for MotoSwap",
+  "license": "MIT",
+  "workspaces": [
+    "common",
+    "cli",
+    "frontend",
+    "sc"
+  ]
+}

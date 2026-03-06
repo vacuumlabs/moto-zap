@@ -1,0 +1,3 @@
+[submodule ".cursor/skills/opnet-skills"]
+	path = .cursor/skills/opnet-skills
+	url = https://github.com/btc-vision/opnet-skills.git
